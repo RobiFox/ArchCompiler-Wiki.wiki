@@ -2,9 +2,9 @@ Variables are defined in the following way:
 `Type name = value;`
 
 List of possible types:
-- String
-- Integer
-- Float
+- string
+- int
+- float
 
 
 Prefixing the definition with `const` turns it into a constant. Constants can not be modified in code and are read only.
